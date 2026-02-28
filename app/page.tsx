@@ -129,7 +129,7 @@ export default function Home() {
                   <ResponsiveContainer width="100%" height="100%">
                     <PieChart>
                       <Pie data={chartData} innerRadius={70} outerRadius={90} paddingAngle={8} dataKey="value" nameKey="name">
-                        {chartData.map((_, index) => <Cell key={index} fill={COLORS[index % COLORS.length]} cornerRadius={10} />)}
+                        {chartData.map((_, index) => <Cell key={index} fill={COLORS[index % COLORS.length]} />)}
                       </Pie>
                       <Tooltip />
                       <Legend verticalAlign="bottom" />
